@@ -6,7 +6,7 @@ _RobotMap_ - Class containing static integers that represent ports on the robot
 
 _OI_ - initializes controls and sets controls to perform commands
 
-_Subsystems _- Contains the different parts of the robot, like the Drive, Shooter, etc. Each subsystem initializes its own components, and contains void methods for all its functions. A subsystem is called using .getInstance.
+_Subsystems_ - Contains the different parts of the robot, like the Drive, Shooter, etc. Each subsystem initializes its own components, and contains void methods for all its functions. A subsystem is called using .getInstance.
 
 _Commands_ - These classes are called by autonomous or the OI, and are what call the methods in the subsystem classes to perform robot operations.
 
